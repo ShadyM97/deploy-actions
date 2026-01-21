@@ -1,0 +1,8 @@
+name: Output Workflow
+on: issues
+jobs:
+  output:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Output Message
+        run: echo "${{ toJson(github) }}"
